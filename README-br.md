@@ -5,6 +5,8 @@
 
 Este projeto foi criado para fins de aprendizado, com foco no consumo de API, multitarefas e desenvolvimento de interface gráfica com PySide6.
 
+![alt text](image.png)
+
 # Pokédex Desktop (PySide6)
 
 Aplicação desktop desenvolvida em Python com PySide6 que consome dados da [PokéAPI](https://pokeapi.co) e exibe as seguintes informações na interface gráfica:
@@ -29,7 +31,7 @@ A interface gráfica possui:
 - **Enter / Return** — Buscar Pokémon  
 - **Seta esquerda** — Pokémon anterior  
 - **Seta direita** — Próximo Pokémon  
-- **Esc** — Fecha a aplicação  
+- **Esc** — Fecha a aplicação
 
 ## Requisitos
 

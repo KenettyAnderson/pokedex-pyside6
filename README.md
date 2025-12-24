@@ -1,9 +1,11 @@
 <p align="center">
   🇺🇸 <strong>English</strong> |
-  🇧🇷 <a href="README.pt-BR.md">Português</a>
+  🇧🇷 <a href="README-BR.md">Português</a>
 </p>
 
 This project was created for learning purposes, focusing on API consumption, multithreading, and GUI development with PySide6.
+
+![alt text](image.png)
 
 # Pokédex Desktop (PySide6)
 
@@ -74,6 +76,3 @@ pokedex/
 ├── README.md
 └── .gitignore
 ```
-
-
-![alt text](image.png)
