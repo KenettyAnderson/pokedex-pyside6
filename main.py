@@ -10,7 +10,7 @@ from PySide6.QtGui import (QPixmap, QFontDatabase, QIcon,
                            QShortcut, QKeySequence)
 from PySide6.QtCore import Qt, QObject, QThread, Signal
 
-# Colocando fazendo o icone aparecer na barra inferior do windows
+# Setting the icon to appear in the Windows taskbar.
 myappid = u"pokedex.app.v1"
 ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(myappid)
 
