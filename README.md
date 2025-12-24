@@ -1,6 +1,6 @@
 <p align="center">
   🇺🇸 <strong>English</strong> |
-  🇧🇷 <a href="README-BR.md">Português</a>
+  🇧🇷 <a href="README-br.md">Português</a>
 </p>
 
 This project was created for learning purposes, focusing on API consumption, multithreading, and GUI development with PySide6.
